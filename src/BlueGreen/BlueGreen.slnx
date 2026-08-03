@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../tests/BlueGreenWebApp.Tests/BlueGreenWebApp.Tests.csproj" />
+  <Project Path="BlueGreenWebApp.csproj" />
+</Solution>
