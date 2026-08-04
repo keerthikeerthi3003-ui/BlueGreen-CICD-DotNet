@@ -23,6 +23,7 @@ This project demonstrates a complete CI/CD solution for an ASP.NET MVC web appli
 ---
 
 ## Project Architecture
+![Project 2 Architecture](project-2-architecture.png)
 
 ```
 Developer
