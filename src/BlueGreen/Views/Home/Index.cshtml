@@ -1,8 +1,128 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "FoodieHub";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<style>
+    .hero {
+        background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+        padding: 55px 20px;
+        border-radius: 18px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        font-weight: 700;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+        color: #555;
+    }
+
+    .food-card {
+        border: none;
+        border-radius: 16px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+        transition: transform 0.2s;
+        height: 100%;
+    }
+
+    .food-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .food-icon {
+        font-size: 70px;
+        text-align: center;
+        padding-top: 25px;
+    }
+
+    .price {
+        font-size: 1.3rem;
+        font-weight: bold;
+        color: #198754;
+    }
+
+    .order-btn {
+        width: 100%;
+    }
+</style>
+
+<div class="hero">
+    <h1>🍽️ FoodieHub</h1>
+    <p>Fresh food delivered to your door.</p>
+    <a href="#menu" class="btn btn-dark btn-lg">Explore Menu</a>
+</div>
+
+<div id="menu">
+    <h2 class="text-center mb-4">Our Popular Dishes</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card">
+                <div class="food-icon">🍕</div>
+                <div class="card-body">
+                    <h4 class="card-title">Margherita Pizza</h4>
+                    <p class="card-text">
+                        Classic pizza with tomato, mozzarella and fresh basil.
+                    </p>
+                    <p class="price">$14.99</p>
+                    <button class="btn btn-success order-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card">
+                <div class="food-icon">🍔</div>
+                <div class="card-body">
+                    <h4 class="card-title">Classic Burger</h4>
+                    <p class="card-text">
+                        Juicy burger served with fresh lettuce, tomato and cheese.
+                    </p>
+                    <p class="price">$11.99</p>
+                    <button class="btn btn-success order-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card">
+                <div class="food-icon">🍝</div>
+                <div class="card-body">
+                    <h4 class="card-title">Creamy Pasta</h4>
+                    <p class="card-text">
+                        Creamy pasta prepared with herbs and parmesan cheese.
+                    </p>
+                    <p class="price">$13.99</p>
+                    <button class="btn btn-success order-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card">
+                <div class="food-icon">🥗</div>
+                <div class="card-body">
+                    <h4 class="card-title">Garden Salad</h4>
+                    <p class="card-text">
+                        Fresh vegetables served with our house dressing.
+                    </p>
+                    <p class="price">$9.99</p>
+                    <button class="btn btn-success order-btn">Order Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="text-center mt-5 mb-4">
+    <h2>Fast. Fresh. Delicious.</h2>
+    <p class="text-muted">
+        Your favourite meals are just a click away.
+    </p>
 </div>
