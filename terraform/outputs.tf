@@ -18,14 +18,6 @@ output "green_slot_url" {
   value       = "https://${azurerm_linux_web_app_slot.green_slot.default_hostname}"
 }
 
-output "development_resource_group" {
-  value = azurerm_resource_group.dev_rg.name
-}
-
-output "staging_resource_group" {
-  value = azurerm_resource_group.staging_rg.name
-}
-
-output "production_resource_group" {
-  value = azurerm_resource_group.prod_rg.name
+output "resource_group" {
+  value = azurerm_resource_group.main_rg.name
 }

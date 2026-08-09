@@ -9,25 +9,6 @@ variable "location" {
   type        = string
   default     = "Canada Central"
 }
-
-variable "dev_resource_group_name" {
-  description = "Development resource group name"
-  type        = string
-  default     = "RG-DotNet-Dev"
-}
-
-variable "staging_resource_group_name" {
-  description = "Staging resource group name"
-  type        = string
-  default     = "RG-DotNet-Staging"
-}
-
-variable "prod_resource_group_name" {
-  description = "Production resource group name"
-  type        = string
-  default     = "RG-DotNet-Prod"
-}
-
 variable "dev_app_service_plan_name" {
   description = "Development App Service Plan name"
   type        = string
